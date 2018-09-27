@@ -11,12 +11,12 @@ Movie:{
 "reviews":"String",
 "ratings":"long",
 "poster":"String",
-"theatres":"Object"
+"theatres":"List<Object>"
 }
 
 City:{
 "cityName":"String",
-"movie":"
+"movie":<("
 {
 "movieName":"String",
 "synopsis":"String",
@@ -30,17 +30,17 @@ City:{
 "ratings":"long",
 "poster":"String",
 "theatres":"Object"
-}
+})>
 ",
 "theatre":"
-{
+<({
  "theaterId":"String",
  "theaterName":"String",
  "theaterCity":"String",
  "theaterAddress":"String",
  "theaterCategory":"String[]",
  "noOfSeats":"String[]"
-}
+})>
 "
 }
 
