@@ -58,7 +58,7 @@ Theatre:
 Shows:
 {
 "showTime":"String[]",
-"ticketPrice":"String"
+"ticketPrice":"int"
 }
 
 ```
