@@ -2,11 +2,16 @@
 Movie:{
 "movieName":"String",
 "synopsis":"String",
-"actor":"String",
+"cast":"String",
 "director":"String",
 "language":"String",
 "genre":"String",
-"poster":"String"
+"releaseDate":"Date",
+"duration":"String",
+"reviews":"String",
+"ratings":"long",
+"poster":"String",
+"theaters":"String"
 }
 
 City:{
