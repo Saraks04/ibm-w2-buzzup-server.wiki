@@ -1,45 +1,49 @@
 ```
 Movie:{
+"movieId":"int",
 "movieName":"String",
-"synopsis":"String",
+"description":"String",
 "cast":"String",
-"director":"String",
 "language":"String",
 "genre":"String",
 "releaseDate":"Date",
 "duration":"String",
 "reviews":"String",
-"ratings":"long",
-"poster":"String",
+"ratings":"int",
+"movieEvents":"List<Object>",
+"backgroundPoster":"String",
+"cardPoster":"String",
 "theatres":"List<Object>"
 }
 
 City:{
-"cityName":"String",
+"city":"String",
 "movie":<("
 {
+"movieId":"int",
 "movieName":"String",
-"synopsis":"String",
+"description":"String",
 "cast":"String",
-"director":"String",
 "language":"String",
 "genre":"String",
 "releaseDate":"Date",
 "duration":"String",
 "reviews":"String",
 "ratings":"long",
-"poster":"String",
-"theatres":"Object"
+"movieEvents":"List<Object>",
+"backgroundPoster":"String",
+"cardPoster":"String",
+"theatres":"List<Object>"
 })>
 ",
 "theatre":"
 <({
  "theaterId":"String",
  "theaterName":"String",
- "theaterCity":"String",
- "theaterAddress":"String",
- "theaterCategory":"String[]",
- "noOfSeats":"String[]"
+ "theaterLocation":"String",
+ "capacity":"int",
+ "userName":"String",
+ "shows":"List<Object>"
 })>
 "
 }
@@ -48,17 +52,34 @@ Theatre:
 {
  "theaterId":"String",
  "theaterName":"String",
- "theaterCity":"String",
- "theaterAddress":"String",
- "theaterCategory":"String[]",
- "noOfSeats":"String[]"
+ "theaterLocation":"String",
+ "capacity":"int",
+ "userName":"String",
+ "shows":"List<Object>"
 }
 
 
 Shows:
 {
-"showTime":"String[]",
-"ticketPrice":"int"
+"showId":"String",
+"showTime":"LocalTime",
+"ticketPrice":"int",
+"seatsRemaining":"int",
+"date":"LocalDate",
+"movieId":"int",
+"status":"boolean"
+}
+
+MovieEvents:
+{
+"movieEventId":"int",
+"movieId":"int",
+"theatreId":"int",
+"showCount":"int",
+"shows":"List<shows>",
+"city":"String",
+"userName":"String",
+"week":"int"
 }
 
 ```
